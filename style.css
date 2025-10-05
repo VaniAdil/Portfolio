@@ -1,0 +1,192 @@
+css
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    width: 100%;
+    background-color: #2E1A47; /* Deep Violet */
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.nav-links{
+    list-style-type: none;
+    display: flex;
+}
+.nav-links li{
+    margin-left: 20px;
+}
+.nav-links a.active {
+    color: #CBA0E6; /* Soft Lavender Highlight */
+    font-weight: bold;
+}
+.nav-links a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}  
+.nav-links a:hover{
+    color: #CBA0E6;
+}
+.menu-toggle{
+    display: none;
+    font-size: 1.5rem;
+    color: #fff;
+    cursor: pointer;
+}
+/* Hero - Section */
+.hero{
+    background: linear-gradient(to right, #9370DB, #6A5ACD); /* Lavender Gradient */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    padding-top: 70px;
+}
+.hero h1{
+    font-size: 3rem;
+}
+.hero p{
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+.btn{
+    display: inline-block;
+    padding: 10px;
+    background-color: #2E1A47; /* Deep Violet */
+    color: #fff;
+    border-radius: 5px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.btn:hover{
+    background: #6A5ACD; /* Darker Lavender */
+}
+/* About */
+.about{
+    padding: 80px ;
+    text-align: center;
+}
+.about h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #6A5ACD;
+}
+.about p{
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+/* Projects */
+.Projects{
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #E6E6FA; /* Light Lavender Background */
+}
+.Projects h2{
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #6A5ACD;
+}
+.project-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.project-card{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    transition: transform 0.3s ease;
+}
+.project-card:hover{
+    transform: translateY(-10px);
+}
+.project-card h3{
+    margin-bottom: 10px;
+    color: #9370DB; /* Medium Lavender */
+}
+/* Contact  */
+.contact{
+    padding: 80px 20px;
+    text-align: center;
+}
+.contact h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #6A5ACD;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+}
+form input, form textarea{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button{
+    margin-top: 10px;
+    cursor: pointer;
+    background: #2E1A47;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+form button:hover{
+    background: #6A5ACD;
+}
+/* footer */
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #2E1A47;
+    color: #CBA0E6;
+}
+/* responsive */
+@media (max-width: 768px) {
+    .nav-links{
+        display: flex;
+        flex-direction: column;
+        background-color: #3B2465;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 20px;
+    }
+    .nav-links li{
+        margin: 15px 0;
+    }
+    .menu-toggle{
+        display: block;
+    }
+}
+
